@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>学习计划看板 1.0</title>
+<link rel="stylesheet" href="src/legacy.css">
+<link rel="stylesheet" href="src/modern.css">
+<link rel="stylesheet" href="src/studio.css">
+<script>
+/* 关闭欢迎页时首帧就不渲染，避免闪一下；放在 head 里 CSS 已就绪 */
+(function(){ try{
+  var p = JSON.parse(localStorage.getItem("sp-test-splash") || "{}") || {};
+  document.documentElement.classList.add("no-splash");
+}catch(e){} })();
+</script>
+</head>
+<body>
+
+<!-- ===== 启动页 Welcome Desk ===== -->
+<div id="splash">
+  <div class="sp-bg"></div>
+  <div class="sp-glow"></div>
+  <div class="sp-center">
+    <div class="sp-hello" id="spHello"><span class="ch">欢</span><span class="ch">迎</span><span class="ch">回</span><span class="ch">来</span></div>
+    <div class="sp-meta">
+      <div class="sp-date" id="spDate">—</div>
+      <div class="sp-subline" id="spSubline">正在读取今天的安排…</div>
+    </div>
+    <div class="sp-acts">
+      <div class="sp-act" data-act="today">
+        <button class="sp-btn sp-primary" id="spToday" type="button">
+          <svg class="sp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.8 19.4 12 7.5 19.2Z" fill="currentColor"/></svg>
+          <span class="sp-lbl">开始今天的日程</span><span class="sp-kbd">Enter</span>
+        </button>
+      </div>
+      <div class="sp-act" data-act="settings">
+        <button class="sp-btn sp-ghost" id="spSetup" type="button">
+          <svg class="sp-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9.4M19.2 7H20M4 17h3.4M13.2 17H20"/><circle cx="16" cy="7" r="2.1"/><circle cx="10" cy="17" r="2.1"/></svg>
+          <span class="sp-lbl">设置</span><span class="sp-kbd">Ctrl ,</span>
+        </button>
+      </div>
+      <div class="sp-act" data-act="quit">
+        <button class="sp-btn sp-quit" id="spQuit" type="button">
+          <svg class="sp-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v8"/><path d="M7.4 6.7a7 7 0 1 0 9.2 0"/></svg>
+          <span class="sp-lbl" id="spQuitLbl">离开</span><span class="sp-kbd">Esc</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="sp-confirm" id="spConfirm">
+    <div class="sp-ct">确定离开计划表？</div>
+    <div class="sp-cd">看板会先存盘，下次打开还在</div>
+    <div class="sp-cbtn">
+      <button class="sp-btn sp-primary" id="spQuitYes" type="button" style="height:44px"><span class="sp-lbl" style="text-align:center">确定离开</span></button>
+      <button class="sp-btn sp-ghost" id="spQuitNo" type="button" style="height:44px"><span class="sp-lbl" style="text-align:center">取消</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="body">
+    <aside class="sidebar">
+      <div class="brand">学习计划</div>
+      <nav class="side-nav" id="sideNav">
+        <button class="side-item on" data-module="today"><span class="si-ico" data-ico="list"></span><span class="si-label">今日</span></button>
+        <button class="side-item" data-module="home"><span class="si-ico" data-ico="layers"></span><span class="si-label">计划</span><span class="si-badge hidden" id="dailyBadge"></span></button>
+        <button class="side-item" data-module="ledger"><span class="si-ico" data-ico="chart"></span><span class="si-label">账本</span></button>
+        <button class="side-item" data-module="schedule"><span class="si-ico" data-ico="calendar"></span><span class="si-label">课程表</span></button>
+      </nav>
+      <div class="side-foot">
+        <div class="sf-row"><span class="sf-dot"></span>连续 <b id="streakN">0</b> 天打卡</div>
+        <div class="sf-row sf-sub">本周完成 <b id="weekDoneN">0</b> 项</div>
+        <button class="studio-setting" id="navSettings" type="button"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>设置</button>
+        <div class="backup-status" id="autoBackupStatus" role="status"><i></i><span>正在同步</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="studio-header"><div class="content-head"><h2 id="modTitle">今日</h2></div>  <div class="topbar">
+    <div class="top-actions">
+      <button class="btn primary" id="btnAdd">+ 新建主任务</button>
+      <div class="menu-wrap">
+        <button class="icon-btn" id="moreBtn" title="更多" aria-label="更多" style="font-size:18px;padding:5px 11px">⋯</button>
+        <div class="menu" id="moreMenu" hidden>
+          <button data-act="theme">深色模式</button>
+          <button data-act="bulk">批量粘贴导入</button>
+          <button data-act="import">导入文件</button>
+          <button data-act="export">导出备份</button>
+          <button data-act="settings">设置</button>
+          <div class="menu-sep"></div>
+          <button data-act="quit" class="danger">退出</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      <div class="studio-content" id="studioContent">
+      <div id="alertBar"></div>
+      <div id="backupBar"></div>
+      <div class="stats hidden" id="stats"></div>
+      <div class="filters hidden" id="filters"></div>
+      <div class="wb" id="wb">
+        <div class="wb-left" id="view"></div>
+        <aside class="wb-right" id="wbRight"></aside>
+      </div>
+      </div>
+      <div id="pageShade" aria-hidden="true"></div>
+    </main>
+  </div>
+</div>
+
+<!-- 长期任务表单（含子任务编辑） -->
+<div class="mask" id="taskMask">
+  <div class="modal wide">
+    <div class="modal-head">
+      <h3 id="taskTitle">新建主任务</h3>
+      <button class="icon-btn" data-close="taskMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label>主任务名称 *</label>
+        <input id="f_title" placeholder="例如：写完开题报告" />
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label>所属项目 / 分类</label>
+          <input id="f_subject" list="subjectList" placeholder="例如：竞赛" />
+          <datalist id="subjectList"></datalist>
+        </div>
+        <div class="field">
+          <label>优先级</label>
+          <select id="f_priority">
+            <option value="P0">P0 · 必须完成</option>
+            <option value="P1" selected>P1 · 重要</option>
+            <option value="P2">P2 · 有空就做</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label>开始日期</label><input id="f_start" placeholder="留空 = 今天" /></div>
+        <div class="field"><label>截止日期</label><input id="f_due" placeholder="例如 2026-10-20 或 10/20" /></div>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label>状态</label>
+          <select id="f_status">
+            <option value="todo">未开始</option>
+            <option value="doing">进行中</option>
+            <option value="done">已完成</option>
+          </select>
+        </div>
+        <div class="field"><label>预计总时长（小时）</label><input id="f_hours" type="number" min="0" step="0.5" placeholder="选填" /></div>
+      </div>
+      <div class="field">
+        <label>子任务（自己拆，随时增减）</label>
+        <div class="sub-editor">
+          <div id="subEditorList"></div>
+          <div class="sub-add">
+            <input id="f_subnew" placeholder="输入子任务后按回车，例如：确定队员分工" />
+            <button class="btn sm" id="btnSubAdd">添加</button>
+          </div>
+        </div>
+        <div class="hint">主任务只管方向，子任务才是每天真正要动手的活。</div>
+      </div>
+      <div class="field">
+        <label>备注</label>
+        <textarea id="f_note" style="min-height:70px" placeholder="选填：关键时间点、验收标准、待确认事项"></textarea>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn ghost" id="btnDeleteTask">删除</button>
+      <div style="flex:1"></div>
+      <button class="btn" data-close="taskMask">取消</button>
+      <button class="btn primary" id="btnSaveTask">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 循环任务表单 -->
+<div class="mask" id="dailyMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="dailyTitle">添加循环任务</h3>
+      <button class="icon-btn" data-close="dailyMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="field"><label>任务名称 *</label><input id="f_d_title" placeholder="例如：精读论文：公司财务 / 中国税制方向" /></div>
+      <div class="grid2">
+        <div class="field">
+          <label>循环周期</label>
+          <select id="f_d_cycle">
+            <option value="1">每天一次</option>
+            <option value="2">每 2 天一次</option>
+            <option value="3" selected>每 3 天一次</option>
+            <option value="7">每周一次</option>
+            <option value="0">只做一次（指定日期）</option>
+          </select>
+        </div>
+        <div class="field"><label>单次时长（分钟）</label><input id="f_d_need" type="number" min="5" step="5" value="60" /></div>
+      </div>
+      <div class="field hidden" id="f_d_once_wrap"><label>做哪一天</label><input id="f_d_once" type="date" /></div>
+      <div class="grid2">
+        <div class="field">
+          <label>常用时段</label>
+          <select id="f_d_session">
+            <option value="morning">上午</option>
+            <option value="afternoon" selected>下午</option>
+            <option value="evening">晚上</option>
+            <option value="any">不限</option>
+          </select>
+        </div>
+        <div class="field"><label>备注时段</label><input id="f_d_slot" placeholder="例如：睡前 21:00-21:40" /></div>
+      </div>
+      <div class="field"><label>备注</label><textarea id="f_d_note" style="min-height:60px" placeholder="选填"></textarea></div>
+      <div class="hint">循环任务按周期自动落进空闲时段；选「只做一次」则只排在你指定的那一天。时长决定它占多久。</div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn sm danger" id="btnDeleteDaily">删除这个任务</button>
+      <div style="flex:1"></div>
+      <button class="btn" data-close="dailyMask">取消</button>
+      <button class="btn primary" id="btnSaveDaily">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 空时段安排任务 -->
+<div class="mask" id="pickMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="pickTitle">安排任务</h3>
+      <button class="icon-btn" data-close="pickMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label class="pick-section-title">临时任务 <span>只做这一次</span></label>
+        <div style="display:flex;gap:8px">
+          <input id="pickNew" placeholder="例如：打印材料、还书、买文具" style="flex:1" />
+          <select id="pickNewNeed" style="width:98px">
+            <option value="15">15 分钟</option>
+            <option value="30">30 分钟</option>
+            <option value="60" selected>60 分钟</option>
+            <option value="90">90 分钟</option>
+            <option value="120">120 分钟</option>
+          </select>
+          <button class="btn primary" id="btnPickNew">加到这里</button>
+        </div>
+        <div class="hint">只会安排在当前时段，删除后不会进入循环任务。</div>
+      </div>
+      <div class="field"><label class="pick-section-title">每日循环任务</label><div class="pick-list" id="pickDaily"></div></div>
+      <div class="field"><label class="pick-section-title">长期任务 · 子任务</label><div class="pick-list" id="pickSub"></div></div>
+      <div class="field"><label class="pick-section-title">长期任务 · 整体任务</label><div class="pick-list" id="pickLong"></div></div>
+    </div>
+    <div class="modal-foot"><button class="btn" data-close="pickMask">关闭</button></div>
+  </div>
+</div>
+
+<!-- 批量粘贴导入 -->
+<div class="mask" id="bulkMask">
+  <div class="modal wide">
+    <div class="modal-head">
+      <h3>批量粘贴导入</h3>
+      <button class="icon-btn" data-close="bulkMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label>每行一条主任务，字段用 <b>|</b> 或 Tab 分隔</label>
+        <textarea id="bulkText" placeholder="写完开题报告 | 课程 | 2026-12-18 | P0&#10;复习专业课 | 考试 | 2026-12-25 | P1&#10;每天背单词 | 循环 | 2026-12-01 | P2"></textarea>
+      </div>
+      <div class="hint">列顺序：<b>任务名称 | 分类 | 截止日期 | 优先级 | 预计时长</b>，后四项可省略；<b>#</b> 开头的行作为备注忽略。子任务建议在卡片里单独加。</div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" data-close="bulkMask">取消</button>
+      <button class="btn primary" id="btnBulkSave">导入</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- 课程表编辑 -->
+<div class="mask" id="schedMask">
+  <div class="modal wide">
+    <div class="modal-head">
+      <h3>我的课程表</h3>
+      <button class="icon-btn" data-close="schedMask">✕</button>
+    </div>
+    <div class="modal-body">
+      
+      <div class="term-row">
+        <label for="termStart">开学日期（第一周周一）</label>
+        <input type="date" id="termStart" />
+        
+      </div>
+      <div class="cls-head">
+        <span>星期</span><span>开始节</span><span>到</span><span>结束节</span><span>课程名</span><span>教室</span><span>起周</span><span>止周</span><span></span>
+      </div>
+      <div id="clsList"></div>
+      <button class="btn sm" id="btnClsAdd" style="margin-top:6px">+ 加一门课</button>
+
+      <div class="subhead">调课 / 补课</div>
+      
+      <div class="mk-head"><span>日期</span><span>按周几上课</span><span>备注（选填）</span><span></span></div>
+      <div id="mkList"></div>
+      <button class="btn sm" id="btnMkAdd" style="margin-top:6px">+ 加一条调课</button>
+    </div>
+    <div class="modal-foot">
+      <button class="btn danger sm" id="btnClsReset" style="margin-right:auto">清空课程表</button>
+      <button class="btn" data-close="schedMask">取消</button>
+      <button class="btn primary" id="btnClsSave">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 假期模式 -->
+<div class="mask" id="vacMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>假期模式</h3>
+      <button class="icon-btn" data-close="vacMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="hint" style="margin-bottom:10px">两种类型都<b>不上课</b>，区别在于排不排学习任务：<br>
+        · <b>法定节假日</b> —— 只停课，循环任务照常排（想在家继续学习时选这个）<br>
+        · <b>放假模式</b> —— 停课，同时不再自动排循环/冲刺任务（出游、返家用这个）</div>
+      <div class="grid2">
+        <div class="field"><label>开始日期</label><input id="f_v_from" placeholder="例如 2026-10-01" /></div>
+        <div class="field"><label>结束日期</label><input id="f_v_to" placeholder="例如 2026-10-07" /></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label>类型</label><select id="f_v_kind">
+          <option value="holiday">法定节假日（停课，任务照排）</option>
+          <option value="leave">放假模式（停课，也不排任务）</option>
+        </select></div>
+        <div class="field"><label>备注（选填）</label><input id="f_v_name" placeholder="例如：国庆回家" /></div>
+      </div>
+      <button class="btn primary sm" id="btnVacAdd">添加这段假期</button>
+      <div style="margin-top:16px;display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <label style="flex:1;font-weight:600;font-size:12.5px">已设置的节假日 / 假期</label>
+        <button class="btn sm" id="btnVacPreset">恢复内置节假日</button>
+      </div>
+      <div id="vacList"></div>
+    </div>
+    <div class="modal-foot"><button class="btn" data-close="vacMask">关闭</button></div>
+  </div>
+</div>
+
+<!-- 备份与恢复 -->
+<div class="mask" id="backupMask">
+  <div class="modal wide">
+    <div class="modal-head">
+      <h3>备份与恢复</h3>
+      <button class="icon-btn" data-close="backupMask">✕</button>
+    </div>
+    <div class="modal-body" id="bkBody"></div>
+    <div class="modal-foot">
+      <button class="btn" data-close="backupMask">关闭</button>
+      <button class="btn primary" id="bkExport2">立即导出文件</button>
+    </div>
+  </div>
+</div>
+
+<!-- 设置 -->
+<div class="mask" id="setMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>设置</h3>
+      <button class="icon-btn" data-close="setMask">✕</button>
+    </div>
+    <div class="modal-body" id="setBody"></div>
+    <div class="modal-foot"><button class="btn" data-close="setMask">关闭</button></div>
+  </div>
+</div>
+
+<!-- 专注计时：选择要专注的任务 -->
+<div class="mask" id="focusMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>开始专注</h3>
+      <button class="icon-btn" data-close="focusMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <section class="free-focus-setup"><h3>自由专注</h3><label>名称（选填）<input id="freeFocusName" placeholder="自由专注" maxlength="80"></label><div class="free-focus-fields"><label>模式<select id="freeFocusMode"><option value="countup">正计时</option><option value="countdown">单次倒计时</option><option value="pomodoro">番茄钟</option></select></label><label>目标分钟<input id="freeFocusMinutes" type="number" min="1" max="240" value="25"></label></div><div id="pomoFields" hidden></div><button class="btn primary" id="freeFocusStart">开始专注</button></section><div class="field"><label>今天的循环任务</label><div class="pick-list" id="focusDaily"></div></div>
+      <div class="field"><label>长期任务的子任务</label><div class="pick-list" id="focusSub"></div></div>
+      <div class="hint">自由专注独立记录；关联任务的专注也会计入时间账本。</div>
+    </div>
+    <div class="modal-foot"><button class="btn" data-close="focusMask">关闭</button></div>
+  </div>
+</div>
+
+<!-- 退出确认 -->
+<div class="mask" id="quitMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>确定退出学习计划看板？</h3>
+      <button class="icon-btn" data-close="quitMask">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;color:var(--text-2);font-size:13.5px;line-height:1.6">看板会先自动存盘，下次打开还在当前进度。未保存的改动不会丢失。</p>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" data-close="quitMask">取消</button>
+      <button class="btn primary" id="btnQuitYes">确定退出</button>
+    </div>
+  </div>
+</div>
+
+<!-- 首次使用透明分步引导 -->
+<div id="coachMask">
+  <div class="coach-hole" id="coachHole"></div>
+  <div class="coach-tip" id="coachTip">
+    <div class="ct-head"><span class="ct-count" id="coachCount"></span><button class="ct-skip" id="coachSkip">跳过</button></div>
+    <div class="ct-title" id="coachTitle"></div>
+    <div class="ct-desc" id="coachDesc"></div>
+    <div class="ct-foot"><button class="btn primary sm" id="coachNext">下一步</button></div>
+  </div>
+</div>
+
+<div class="focus-dock" id="focusDock"></div>
+
+<input type="file" id="fileInput" accept=".json,application/json" class="hidden" />
+<div class="toast" id="toast"></div>
+
+<script src="src/core.js"></script>
+<script src="src/course-import.js"></script>
+<script src="src/modern-ui.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

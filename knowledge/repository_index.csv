@@ -1,0 +1,140 @@
+﻿ID,分类,优先级,仓库,URL,借鉴点,证据等级,许可状态,README路径,README_blob前缀,阅读摘记
+R001,学习计划与任务管理,A,super-productivity/super-productivity,https://github.com/super-productivity/super-productivity,任务、时间跟踪与专注结合；研究任务完成后如何回写时长。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,775d2c7047,采集、计划、专注、复盘的离线流程
+R002,学习计划与任务管理,A,Saxermi/study_tracker,https://github.com/Saxermi/study_tracker,本地优先学习计划、周计划、课程及复盘；对照原生 JS 实现。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,62cab7d996,本地学习计划、课程、子任务及休息计时
+R003,学习计划与任务管理,A,CondaLabs/unitask,https://github.com/CondaLabs/unitask,大学课程、截止日期、课表、专注计时及离线使用；研究移动端导航。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,3a21bc40c7,学生离线课程表与截止日期
+R004,学习计划与任务管理,A,arasamuthum-rgb/student-study-planner,https://github.com/arasamuthum-rgb/student-study-planner,研究确定性学科权重与接受/修改/拒绝智能计划的交互。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,70f4bfb63d,课程、考试、计时和真实学习活动
+R005,学习计划与任务管理,A,suburb6/StudySky,https://github.com/suburb6/StudySky,学生工作台、课表、笔记、复习及本地 OCR；研究导入和冲突提醒。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7d2e968f61,课表重叠检查、iCal、OCR
+R006,学习计划与任务管理,B,moodigg/uni-planner,https://github.com/moodigg/uni-planner,离线周课表与快速输入；研究首页负担和免账号路径。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,af0b08c61e,离线 localStorage 周课程
+R007,学习计划与任务管理,B,e-caste/study-planner,https://github.com/e-caste/study-planner,研究课程与学习任务的组织方式。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d40878a427,依据文件估计学习耗时
+R008,学习计划与任务管理,B,lucakbb/eth-study-planner,https://github.com/lucakbb/eth-study-planner,研究高校课程计划及学期组织。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,591debe8c4,Firestore 课程缓存
+R009,学习计划与任务管理,B,yashrajagawane/studyflow-pwa,https://github.com/yashrajagawane/studyflow-pwa,研究学习计划的 PWA 交互与安装路径。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,bbf9a68312,移动优先、本地 PWA
+R010,学习计划与任务管理,B,kaorii-ako/Shiori-v1,https://github.com/kaorii-ako/Shiori-v1,学习计划候选；检查任务层级、首页及反馈流程。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ae34c68091,Gemini 根据教学大纲制定每日计划
+R011,学习计划与任务管理,B,SparshGarg999/ExamArchitect,https://github.com/SparshGarg999/ExamArchitect,备考计划候选；检查考试日期和阶段分解设计。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,890996a7b7,考试分阶段学习路线
+R012,学习计划与任务管理,A,manuelernestog/weektodo,https://github.com/manuelernestog/weektodo,一周任务轻量视图；借鉴低密度、短期执行入口。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,eed4535d03,极简周计划、循环任务
+R013,学习计划与任务管理,B,alainm23/planify,https://github.com/alainm23/planify,借鉴个人任务的收件箱、日期组织和完成反馈。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ea573dd8a0,任务拖动、分组、日历、提醒
+R014,学习计划与任务管理,B,getting-things-gnome/gtg,https://github.com/getting-things-gnome/gtg,研究任务层次及依赖关系的表达。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,67c9923ea9,GTD 任务项目组织、同步插件
+R015,学习计划与任务管理,B,dongdongbh/Mindwtr,https://github.com/dongdongbh/Mindwtr,研究跨平台个人任务管理与快速录入。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1b9ed010f1,离线 GTD 任务采集
+R016,学习计划与任务管理,B,plankanban/planka,https://github.com/plankanban/planka,研究任务拖拽、顺序与状态转换；不照搬企业看板。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b88e548bd3,看板拖拽、多视图
+R017,学习计划与任务管理,B,obsidian-tasks-group/obsidian-tasks,https://github.com/obsidian-tasks-group/obsidian-tasks,研究重复任务、截止日期与查询。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,63d214c103,截止、循环、完成日期及同源数据筛选
+R018,学习计划与任务管理,B,chrisvel/tududi,https://github.com/chrisvel/tududi,研究目标、任务和日程整合的产品交互。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f169ec284b,项目、领域、标签、循环任务
+R019,学习计划与任务管理,B,BaldissaraMatheus/Tasks.md,https://github.com/BaldissaraMatheus/Tasks.md,研究本地文本化任务与迁移可读性。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f67cfacc77,Markdown 任务看板及迁移
+R020,学习路径、复习与游戏化,A,ankitects/anki,https://github.com/ankitects/anki,学习卡片、到期复习、实际反馈；勿直接套用于所有任务。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,29168e81d0,桌面间隔复习
+R021,学习路径、复习与游戏化,A,ankidroid/Anki-Android,https://github.com/ankidroid/Anki-Android,移动学习队列、统计及离线交互。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,84dc738260,Anki Android 客户端；概览级证据
+R022,学习路径、复习与游戏化,A,open-spaced-repetition/ts-fsrs,https://github.com/open-spaced-repetition/ts-fsrs,JS/TS 的 FSRS 复习排程；仅用于有记忆反馈的任务。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,992fbb4867,FSRS 复习日志和优化器；该版要求 Node 24+
+R023,学习路径、复习与游戏化,B,open-spaced-repetition/fsrs4anki,https://github.com/open-spaced-repetition/fsrs4anki,复习策略验证与历史记录建模。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f0c3fa105b,调度器与优化器分离
+R024,学习路径、复习与游戏化,B,open-spaced-repetition/free-spaced-repetition-scheduler,https://github.com/open-spaced-repetition/free-spaced-repetition-scheduler,研究记忆排程接口和评估思路。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,cc36ff4a2b,适应记忆表现与提前或延后复习
+R025,学习路径、复习与游戏化,B,st3v3nmw/obsidian-spaced-repetition,https://github.com/st3v3nmw/obsidian-spaced-repetition,研究笔记与复习队列结合。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0b15ba5e69,笔记与复习卡片结合
+R026,学习路径、复习与游戏化,A,cuixueshe/earthworm,https://github.com/cuixueshe/earthworm,分段语言学习与即时反馈；研究中文用户体验。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2b0a804a3d,游戏式句子与听写；AGPL-3.0
+R027,学习路径、复习与游戏化,A,mengxi-ream/read-frog,https://github.com/mengxi-ream/read-frog,学习工具、阅读界面与词汇入口；研究低干扰交互。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,659837ac3e,浏览器语境词汇与 FSRS
+R028,学习路径、复习与游戏化,B,designfuchen/word-atlas,https://github.com/designfuchen/word-atlas,词汇学习候选；检查词汇进度和视觉表达。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,8dd91c199e,图像音频、主动回忆与本地进度
+R029,学习路径、复习与游戏化,B,echo-loop/Echo-Loop,https://github.com/echo-loop/Echo-Loop,复习类候选；检查反馈记录与周期任务组织。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1d8a30f45e,听力反复练习的进阶流程
+R030,学习路径、复习与游戏化,B,olmps/memo,https://github.com/olmps/memo,研究复习卡片的最少操作路径。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0e56eca72e,Flutter 编程向间隔复习
+R031,学习路径、复习与游戏化,B,andymatuschak/orbit,https://github.com/andymatuschak/orbit,研究嵌入式主动回忆练习。,已读取 README 摘录；非完整源码审计,待逐项审查,Readme.md,2be09560bf,小任务间隔安排与记忆媒介
+R032,学习路径、复习与游戏化,B,mnemosyne-proj/mnemosyne,https://github.com/mnemosyne-proj/mnemosyne,研究记忆练习反馈与复习策略。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b07399cc42,间隔复习及记忆研究
+R033,学习路径、复习与游戏化,A,HabitRPG/habitica,https://github.com/HabitRPG/habitica,研究游戏化奖励、任务与习惯关系；避免惩罚式留存。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,6c2906d28c,README 对 AI 生成的 PR 有限制；不提交或复制其代码
+R034,学习路径、复习与游戏化,A,iSoron/uhabits,https://github.com/iSoron/uhabits,习惯日历、连续性与统计；借鉴平静的反馈。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,5ccef78b66,习惯进度跟踪
+R035,学习路径、复习与游戏化,A,daya0576/beaverhabits,https://github.com/daya0576/beaverhabits,研究简洁习惯列表和历史打卡。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a563454172,简单自托管习惯管理，不强制目标
+R036,学习路径、复习与游戏化,B,FriesI23/mhabit,https://github.com/FriesI23/mhabit,习惯记录、趋势及移动端操作参考。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1711964c46,微习惯评分、图表
+R037,学习路径、复习与游戏化,B,xpavle00/Habo,https://github.com/xpavle00/Habo,研究习惯创建和日常签到界面。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,736ec68af8,极简隐私设计、可选端到端同步
+R038,学习路径、复习与游戏化,B,InlitX/streak,https://github.com/InlitX/streak,研究连续完成状态与恢复反馈。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,35d6d5eedd,一键记录、网格、连续记录
+R039,学习路径、复习与游戏化,B,dohsimpson/HabitTrove,https://github.com/dohsimpson/HabitTrove,研究奖励与习惯激励的平衡。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a2f2253c26,习惯积分与连续记录；不照搬奖励机制
+R040,学习路径、复习与游戏化,B,hunter-ji/obsidian-easy-tracker,https://github.com/hunter-ji/obsidian-easy-tracker,研究日期打卡与可视化记录。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,6b8d443624,笔记内目标追踪
+R041,学习路径、复习与游戏化,B,FMCorz/moodle-block_xp,https://github.com/FMCorz/moodle-block_xp,研究经验值、等级与教育行为反馈；不把学习时间等同掌握程度。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a7cc4ac4f0,Moodle 学习等级及积分
+R042,记账、预算与时间账本,A,actualbudget/actual,https://github.com/actualbudget/actual,信封预算、本地优先及周期记录；将预算单位映射为分钟。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,57e95060c5,本地优先 Node 预算、同步
+R043,记账、预算与时间账本,A,firefly-iii/firefly-iii,https://github.com/firefly-iii/firefly-iii,账户流水、分类、预算和报告；借鉴可追踪账目而非金融术语。,已读取 README 摘录；非完整源码审计,待逐项审查,readme.md,2cc76d511f,私人财务管理、无云与 AI
+R044,记账、预算与时间账本,A,mayswind/ezbookkeeping,https://github.com/mayswind/ezbookkeeping,快速记账、分类统计与移动端；借鉴少字段记录学习耗时。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,9011c35ab2,流水导入、筛选与图表
+R045,记账、预算与时间账本,A,ananthakumaran/paisa,https://github.com/ananthakumaran/paisa,预算、图表及交易明细；参考由汇总钻取明细。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1b878bb0e0,个人财务管理；概览
+R046,记账、预算与时间账本,A,TNT-Likely/BeeCount,https://github.com/TNT-Likely/BeeCount,中文记账产品候选；研究快速录入和月度概览。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ce99236311,私人记账、票据等信息
+R047,记账、预算与时间账本,B,moneymanagerex/moneymanagerex,https://github.com/moneymanagerex/moneymanagerex,研究账目、分类、周期记录与导入导出。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,277fde1438,类别层级、拆分、标签
+R048,记账、预算与时间账本,B,Tanq16/ExpenseOwl,https://github.com/Tanq16/ExpenseOwl,研究简洁支出看板；将消费趋势映射为学习投入。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,cf55015aa6,月饼图、现金流
+R049,记账、预算与时间账本,B,teelur/budget-board,https://github.com/teelur/budget-board,研究预算计划与实际支出差额表达。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,41faa5b77a,月度交易分类和目标
+R050,记账、预算与时间账本,B,range-of-motion/budget,https://github.com/range-of-motion/budget,研究预算分类和周期视图。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,945303d92f,标签、CSV 导入
+R051,记账、预算与时间账本,B,whisper-money/whisper-money,https://github.com/whisper-money/whisper-money,财务管理候选；检查简约图表与隐私方案。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,22732cde36,开支数据隐私
+R052,记账、预算与时间账本,B,ghostfolio/ghostfolio,https://github.com/ghostfolio/ghostfolio,研究资产分配图与区间切换；不引入投资功能。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,4823e9fb3b,资产数据管理；不借用投资业务
+R053,记账、预算与时间账本,B,RIP-Comm/sossoldi,https://github.com/RIP-Comm/sossoldi,研究财务概览、趋势和移动端信息层级。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7fe557f402,资产及支出管理
+R054,记账、预算与时间账本,B,kevinschaich/mintable,https://github.com/kevinschaich/mintable,研究交易导入与类别组织。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,900cb64a3b,余额、交易聚合和预算分析
+R055,问卷、初次引导与结构化表单,A,surveyjs/survey-library,https://github.com/surveyjs/survey-library,分支问卷、条件显示与 JSON 定义；参考数据模型。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,fffeddd52c,浏览器 JSON 表单
+R056,问卷、初次引导与结构化表单,A,baptisteArno/typebot.io,https://github.com/baptisteArno/typebot.io,对话式分步问卷；研究用户路径而非完整平台依赖。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,32213cad47,条件分支、对话式表单
+R057,问卷、初次引导与结构化表单,A,didi/xiaoju-survey,https://github.com/didi/xiaoju-survey,中文问卷构建、题型和交互参考。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,c2be2dc21a,题型、跳转、显示规则
+R058,问卷、初次引导与结构化表单,B,formbricks/formbricks,https://github.com/formbricks/formbricks,研究短问卷与反馈事件的组织。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,251685c7bf,用户生命周期调查
+R059,问卷、初次引导与结构化表单,B,heyform/heyform,https://github.com/heyform/heyform,研究逐题填写、进度与条件逻辑。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,6c48714be8,对话式表单
+R060,问卷、初次引导与结构化表单,B,OpnForm/OpnForm,https://github.com/OpnForm/OpnForm,研究表单校验、可编辑回答和动态字段。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,e74b3aab39,表单逻辑及分析
+R061,问卷、初次引导与结构化表单,B,alibaba/formily,https://github.com/alibaba/formily,研究声明式表单 schema 和字段联动。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,608b81c0d3,字段状态分散管理、减少重渲染
+R062,问卷、初次引导与结构化表单,B,react-hook-form/react-hook-form,https://github.com/react-hook-form/react-hook-form,若未来采用 React，研究表单状态与验证；现阶段不必引入。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,46b944dd0f,表单错误提示及用户体验
+R063,问卷、初次引导与结构化表单,B,TanStack/form,https://github.com/TanStack/form,研究类型化表单状态、校验和提交边界。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,3f7218c938,无界面表单状态和校验
+R064,问卷、初次引导与结构化表单,B,formsmd/formsmd,https://github.com/formsmd/formsmd,研究文本驱动的问卷配置。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,43927b4913,原生 JS/CSS 表单替代方案
+R065,问卷、初次引导与结构化表单,B,rjsf-team/react-jsonschema-form,https://github.com/rjsf-team/react-jsonschema-form,研究 schema 到表单的映射；仅作架构参考。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,78f48a2433,React JSON Schema 表单；概览级证据
+R066,问卷、初次引导与结构化表单,B,ajv-validator/ajv,https://github.com/ajv-validator/ajv,本地 JSON Schema 校验；用于问卷、模型建议及导入数据。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d0c4c08a5b,AJV 数据校验
+R067,问卷、初次引导与结构化表单,B,json-schema-org/json-schema-spec,https://github.com/json-schema-org/json-schema-spec,规范参照；明确 required、enum、范围及版本。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,e08e2feac7,JSON Schema 约束词汇
+R068,前端动效与信息表达,A,lovesky514514-cmd/sky-zhiyi-career-workspace,https://github.com/lovesky514514-cmd/sky-zhiyi-career-workspace,实际已读前端；借鉴 shadeMove、pageIn、panelIn、选择反馈、数字动画；不复制英文 eyebrow。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,4194922811,SKY 职忆 README；结合此前读取的四个前端文件
+R069,前端动效与信息表达,A,motiondivision/motion,https://github.com/motiondivision/motion,研究 JS 动效、布局过渡；先评估原生 CSS 能否满足。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2f173be65a,JS、React、Vue 动画
+R070,前端动效与信息表达,A,formkit/auto-animate,https://github.com/formkit/auto-animate,低配置列表增删与重排动效；适配原生 JS 候选。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b92e17e0ad,低接入成本的自动布局动画
+R071,前端动效与信息表达,B,barbajs/barba,https://github.com/barbajs/barba,研究页面进入退出和转场编排；单页软件不必直接接入。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f4f292384e,Barba 页面转场
+R072,前端动效与信息表达,B,swup/swup,https://github.com/swup/swup,研究页面切换与内容替换生命周期。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,c71fa6d53e,页面转场与滚动生命周期
+R073,前端动效与信息表达,B,tweenjs/tween.js,https://github.com/tweenjs/tween.js,研究数值插值、进度条变化和缓动。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,030e178380,补间与缓动
+R074,前端动效与信息表达,B,barvian/number-flow,https://github.com/barvian/number-flow,研究数值滚动的可读性与动态变化。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1b279856bb,数字动画
+R075,前端动效与信息表达,B,ibelick/motion-primitives,https://github.com/ibelick/motion-primitives,研究微交互设计，不直接复制 React 组件到原生 JS。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,cbbeeee210,Motion primitives；概览级证据
+R076,前端动效与信息表达,B,tobiasahlin/moving-letters,https://github.com/tobiasahlin/moving-letters,研究文字进入动效；只用于少数场景，不做装饰性标题。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,488d436969,anime.js 文字动效；不照搬花哨文字
+R077,前端动效与信息表达,B,okikio/spring-easing,https://github.com/okikio/spring-easing,研究弹簧缓动曲线与位移动效。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2b2ce072fa,弹簧缓动帧
+R078,前端动效与信息表达,B,aholachek/react-animation-comparison,https://github.com/aholachek/react-animation-comparison,对比动效实现思路；不强制技术栈迁移。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ff7e585ed4,交错动画对比
+R079,前端动效与信息表达,B,merri-ment/lazy-line-painter,https://github.com/merri-ment/lazy-line-painter,研究 SVG 路径绘制，用于学习路线与完成标记。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,43d31a4d2a,SVG 路径动画
+R080,前端动效与信息表达,B,motion-canvas/motion-canvas,https://github.com/motion-canvas/motion-canvas,研究时间线驱动的动效原理；不作为运行时依赖。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,446c8db1aa,生成器、动画编辑器；非本轮运行时
+R081,前端动效与信息表达,B,konvajs/konva,https://github.com/konvajs/konva,研究复杂交互画布；当前不需要引入 canvas 工作台。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2c384c0301,Canvas 场景与拖动
+R082,日历、排程与冲突约束,A,google/or-tools,https://github.com/google/or-tools,CP-SAT 约束排程基准；比较现有贪心算法，不默认捆绑 Python。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,37cab24c9a,组合优化
+R083,日历、排程与冲突约束,A,TimefoldAI/timefold-solver,https://github.com/TimefoldAI/timefold-solver,研究硬软约束、得分与增量调度。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,1fa4bba299,约束学校排程
+R084,日历、排程与冲突约束,B,TimefoldAI/timefold-quickstarts,https://github.com/TimefoldAI/timefold-quickstarts,阅读课表等求解示例；验证约束表达。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0e6cc66ddb,约束求解示例
+R085,日历、排程与冲突约束,B,chocoteam/choco-solver,https://github.com/chocoteam/choco-solver,研究约束传播及可行解搜索。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,34829c0e56,Choco 约束
+R086,日历、排程与冲突约束,B,scipopt/scip,https://github.com/scipopt/scip,研究优化问题与可行性基准，不直接接入桌面软件。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0764bab0f2,SCIP 整数约束
+R087,日历、排程与冲突约束,B,MiniZinc/minizinc-python,https://github.com/MiniZinc/minizinc-python,研究声明式排程和离线对照实验。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,c7a324947b,Python MiniZinc 模型
+R088,日历、排程与冲突约束,B,PyJobShop/PyJobShop,https://github.com/PyJobShop/PyJobShop,研究任务依赖及资源受限调度。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b00413a920,释放时间、截止、休息约束
+R089,日历、排程与冲突约束,B,lume/kiwi,https://github.com/lume/kiwi,研究线性约束求解；不将其误当作完整离散排程器。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,67743edd3c,Cassowary TS 布局约束
+R090,日历、排程与冲突约束,A,fullcalendar/fullcalendar,https://github.com/fullcalendar/fullcalendar,日历事件渲染、拖拽、交互；区分免费与商业插件。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,308b7fe1d0,可拖动日历
+R091,日历、排程与冲突约束,B,gpbl/react-day-picker,https://github.com/gpbl/react-day-picker,研究日期选择可访问性及日期范围。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,87d4101c46,受控日期选择
+R092,日历、排程与冲突约束,B,wojtekmaj/react-calendar,https://github.com/wojtekmaj/react-calendar,研究日历视图与日期选择状态。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,8b075283d4,React 日历变更事件
+R093,日历、排程与冲突约束,B,mark-when/markwhen,https://github.com/mark-when/markwhen,研究时间线数据与可视化表达。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a27deed477,文本时间线；编辑器并非全部开源
+R094,日历、排程与冲突约束,B,chronotope/chrono,https://github.com/chronotope/chrono,研究日期、时间区间和时区语义（Rust）。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,58e16f3c7f,Rust 日期、时区
+R095,日历、排程与冲突约束,B,date-fns/date-fns,https://github.com/date-fns/date-fns,日期计算、周/月范围与边界测试。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,87b4d586cf,不可变日期操作
+R096,日历、排程与冲突约束,B,moment/luxon,https://github.com/moment/luxon,时区、日期时间、持续时长；作为时间模型参考。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,5ac623d840,Luxon 区间、时区
+R097,本地轻量模型、推理与输出校验,A,QwenLM/Qwen3,https://github.com/QwenLM/Qwen3,0.6B/1.7B 模型候选；先测中文字段抽取与任务分解。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d0b77b3169,Qwen 本地 CPU/GPU 运行指南
+R098,本地轻量模型、推理与输出校验,A,ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,GGUF 本地推理、CPU/GPU 可选及独立进程方案。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,8f2b101415,llama.cpp 本地推理
+R099,本地轻量模型、推理与输出校验,A,withcatai/node-llama-cpp,https://github.com/withcatai/node-llama-cpp,Node 接入本地模型与 JSON schema 约束输出；核验 Electron ABI 与打包。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,435eb31d5a,Node llama.cpp 本地接入
+R100,本地轻量模型、推理与输出校验,A,huggingface/transformers.js,https://github.com/huggingface/transformers.js,浏览器/Node 模型推理；比较轻量分类与抽取方案。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7027200859,Transformers.js 分类、抽取等任务
+R101,本地轻量模型、推理与输出校验,A,mlc-ai/web-llm,https://github.com/mlc-ai/web-llm,WebGPU 推理备选；检测设备兼容性和显存。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,c36be77aae,WebLLM WebGPU
+R102,本地轻量模型、推理与输出校验,B,ollama/ollama,https://github.com/ollama/ollama,开发期对比测试和已有本地模型用户接入，不强制安装。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2a7dd787dc,Ollama 本地 API
+R103,本地轻量模型、推理与输出校验,B,mozilla-ai/llamafile,https://github.com/mozilla-ai/llamafile,研究便携式推理运行时与独立分发。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a7a9bff989,单文件运行时
+R104,本地轻量模型、推理与输出校验,B,nomic-ai/gpt4all,https://github.com/nomic-ai/gpt4all,研究桌面离线推理的交互及模型管理。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,4450198c23,私人桌面推理
+R105,本地轻量模型、推理与输出校验,B,openvinotoolkit/openvino,https://github.com/openvinotoolkit/openvino,研究 CPU/iGPU 推理优化及硬件适配。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7fa8d27f1e,OpenVINO CPU/NPU 推理
+R106,本地轻量模型、推理与输出校验,B,lemonade-sdk/lemonade,https://github.com/lemonade-sdk/lemonade,研究本地模型设备适配和服务生命周期。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,5e3855160c,可嵌入本地模型服务
+R107,本地轻量模型、推理与输出校验,B,onnx/onnx,https://github.com/onnx/onnx,模型交换格式与兼容性参照。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,3526422d4d,ONNX 模型格式
+R108,本地轻量模型、推理与输出校验,B,lutzroeder/netron,https://github.com/lutzroeder/netron,检查模型输入输出和图结构；仅开发辅助。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,e09357fbde,模型可视化工具
+R109,本地轻量模型、推理与输出校验,B,mangiucugna/json_repair,https://github.com/mangiucugna/json_repair,研究损坏 JSON 恢复；不能替代 schema 校验或语义检查。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f6a8ba21a4,JSON 修复；本项目优先拒绝无效输出
+R110,本地轻量模型、推理与输出校验,B,glideapps/quicktype,https://github.com/glideapps/quicktype,研究数据结构与类型生成；约束 AI 输出接口。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,fe089d85a5,数据契约类型生成
+R111,专注计时、统计与学习反馈,A,Splode/pomotroid,https://github.com/Splode/pomotroid,研究极简番茄钟及桌面计时界面。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d150653495,可配置专注计时器
+R112,专注计时、统计与学习反馈,A,vladelaina/Catime,https://github.com/vladelaina/Catime,研究简洁计时、桌面常驻和低打扰交互。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7bd6a7eedc,Catime 轻量 C 实现
+R113,专注计时、统计与学习反馈,B,zidoro/pomatez,https://github.com/zidoro/pomatez,研究任务与番茄钟关联、状态切换。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,13c839cb8a,特别休息时间
+R114,专注计时、统计与学习反馈,B,ivoronin/TomatoBar,https://github.com/ivoronin/TomatoBar,研究菜单栏式计时与最小状态提示。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a9b7b78818,JSON 状态转换记录
+R115,专注计时、统计与学习反馈,B,schmich/marinara,https://github.com/schmich/marinara,研究计时设置、提醒与浏览器场景。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b0c5dcec75,计时历史统计
+R116,专注计时、统计与学习反馈,B,adrcotfas/goodtime,https://github.com/adrcotfas/goodtime,研究专注/休息切换与统计。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ad5afaa146,极简计时
+R117,专注计时、统计与学习反馈,B,RoderickQiu/wnr,https://github.com/RoderickQiu/wnr,研究自定义工作休息间隔与桌面提醒。,已读取 README 摘录；非完整源码审计,待逐项审查,README.zh-CN.md,139f86585e,可扩展时间管理（中文 README）
+R118,专注计时、统计与学习反馈,B,amitmerchant1990/pomolectron,https://github.com/amitmerchant1990/pomolectron,研究 Electron 专注计时实现。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,422751c968,不同休息计时
+R119,专注计时、统计与学习反馈,A,apache/echarts,https://github.com/apache/echarts,研究学习投入堆叠图、热力图、数据钻取。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,35164a15e3,ECharts 图表；概览
+R120,专注计时、统计与学习反馈,B,recharts/recharts,https://github.com/recharts/recharts,研究统计图组件表达；不强制 React。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ea3531cacf,React 声明式图表
+R121,专注计时、统计与学习反馈,B,tradingview/lightweight-charts,https://github.com/tradingview/lightweight-charts,研究高性能时间序列和交互趋势图。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f9d02d99f4,轻量可交互金融图表
+R122,专注计时、统计与学习反馈,B,chartist-js/chartist,https://github.com/chartist-js/chartist,研究精简 SVG 图表实现。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,b9805aa865,SVG/CSS 响应式图表
+R123,专注计时、统计与学习反馈,B,sbstjn/timesheet.js,https://github.com/sbstjn/timesheet.js,研究时间记录的时间线可视化。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,579b4a56f7,HTML 时间表
+R124,专注计时、统计与学习反馈,B,jwilber/roughViz,https://github.com/jwilber/roughViz,研究可视化草图风格；不改变原作者整体风格。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,23b54ae9c2,粗绘图表风格；不用于精确图表
+R125,本地数据、桌面工程与可靠性,A,electron/electron,https://github.com/electron/electron,主进程、preload、IPC 边界及运行时兼容。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,7d33299fe5,Electron 跨平台桌面开发依赖
+R126,本地数据、桌面工程与可靠性,A,microsoft/playwright,https://github.com/microsoft/playwright,端到端测试：启动、问卷、计划、重排、保存、恢复。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d4c06545fd,Playwright 多浏览器自动化
+R127,本地数据、桌面工程与可靠性,A,dubzzz/fast-check,https://github.com/dubzzz/fast-check,属性测试：排程不重叠、期限、分钟数守恒及幂等。,已读取 README 摘录；非完整源码审计,待逐项审查,packages/fast-check/README.md,c7972a38b7,JS/TS 属性测试
+R128,本地数据、桌面工程与可靠性,B,jestjs/jest,https://github.com/jestjs/jest,业务逻辑测试与回归。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,230754499a,Jest 监听与快照
+R129,本地数据、桌面工程与可靠性,B,storybookjs/storybook,https://github.com/storybookjs/storybook,未来组件化后用于状态展示和视觉回归。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0d85d5e19c,Storybook 组件沙盒
+R130,本地数据、桌面工程与可靠性,B,promptfoo/promptfoo,https://github.com/promptfoo/promptfoo,本地模型输出质量和回归评估。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,2a56017c26,Promptfoo 本地模型评估
+R131,本地数据、桌面工程与可靠性,B,sql-js/sql.js,https://github.com/sql-js/sql.js,研究纯 JS/WASM SQLite 的本地存储方案。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,72f9e8df51,SQLite WASM / SQL.js
+R132,本地数据、桌面工程与可靠性,B,WiseLibs/better-sqlite3,https://github.com/WiseLibs/better-sqlite3,研究原生 SQLite 与事务；验证 Electron 打包和 ABI。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,0a85787f60,better-sqlite3 Node 接口
+R133,本地数据、桌面工程与可靠性,B,sqlite/sqlite-wasm,https://github.com/sqlite/sqlite-wasm,研究 WASM 数据层及浏览器备选。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,a5ac9afc2c,SQLite WASM 模块；Node 内存限制需注意
+R134,本地数据、桌面工程与可靠性,B,pubkey/rxdb,https://github.com/pubkey/rxdb,研究本地优先同步、schema 和冲突解决；首版不强制同步。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,e43faaa9bb,RxDB 后端无关复制
+R135,本地数据、桌面工程与可靠性,B,laurent22/joplin,https://github.com/laurent22/joplin,研究本地优先桌面应用的导入、导出与迁移体验。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,6f9f342fa1,Joplin 离线优先
+R136,本地数据、桌面工程与可靠性,B,logseq/logseq,https://github.com/logseq/logseq,研究本地知识与任务数据的可携带性。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,662bad17d5,Logseq DB 分支、稳定性区分
+R137,本地数据、桌面工程与可靠性,B,PaddlePaddle/PaddleOCR,https://github.com/PaddlePaddle/PaddleOCR,后续课表图片识别候选；先提供手动/表格导入。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,d3a9c16b6b,PaddleOCR 图片/PDF 结构化
+R138,本地数据、桌面工程与可靠性,B,naptha/tesseract.js,https://github.com/naptha/tesseract.js,离线浏览器 OCR 备选；评估中文课表识别率。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,f87eb0dbae,Tesseract.js 本地脚本、浏览器与 Node
+R139,本地数据、桌面工程与可靠性,B,hiroi-sora/Umi-OCR,https://github.com/hiroi-sora/Umi-OCR,研究桌面离线 OCR 的导入和批量处理。,已读取 README 摘录；非完整源码审计,待逐项审查,README.md,ec03688a04,Umi-OCR 离线及批量识别

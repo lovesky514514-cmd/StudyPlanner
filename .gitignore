@@ -1,0 +1,18 @@
+# User data / 用户数据
+/data/
+model-config.json
+*.tmp
+.env
+.env.*
+!.env.example
+# Build and local environments / 构建与本地环境
+node_modules/
+dist/
+release/
+*.exe
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
